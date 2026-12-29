@@ -16,14 +16,14 @@ class Protected_Video_Admin {
 	/**
 	 * The plugin ID.
 	 *
-	 * @var string $plugin_name The ID of this plugin.
+	 * @var non-falsy-string $plugin_name The ID of this plugin.
 	 */
 	private $plugin_name;
 
 	/**
 	 * Initialize the class and set its properties.
 	 *
-	 * @param string $plugin_name The name of this plugin.
+	 * @param non-falsy-string $plugin_name The name of this plugin.
 	 */
 	public function __construct( $plugin_name ) {
 		$this->plugin_name = $plugin_name;

@@ -25,7 +25,7 @@ grumphp:
         phpcs:
             standard: ['.phpcs.xml']
             triggered_by: ['php']
-        phpmd:
+        phpmd3:
             ruleset: ['cleancode', 'naming']
         phpmnd:
             exclude:

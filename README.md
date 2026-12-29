@@ -26,13 +26,14 @@ To embed a video either search for "Protected Video" in the Block Editor, or use
 
 Ensure you have the following installed:
 
-- [Node.js](https://nodejs.org/)
+- [Node.js](https://nodejs.org/) 26 LTS with npm 12
+- [PHP](https://www.php.net/) 8.4 for the development tools, matching CI
 - [Composer](https://getcomposer.org/)
 - [Docker](https://www.docker.com/)
 
 Start a WordPress instance for developing this plugin:
 
-1. `npm install`
+1. `npm ci`
 2. `composer install`
 3. `npm run build`
 4. `npm run env start`

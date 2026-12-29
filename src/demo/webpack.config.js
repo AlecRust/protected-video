@@ -7,7 +7,6 @@ const pluginVersion = blockJson.version;
 const MiniCssExtractPlugin = require( 'mini-css-extract-plugin' );
 const HtmlWebpackPlugin = require( 'html-webpack-plugin' );
 const CssMinimizerPlugin = require( 'css-minimizer-webpack-plugin' );
-const TerserPlugin = require( 'terser-webpack-plugin' );
 const CopyPlugin = require( 'copy-webpack-plugin' );
 
 module.exports = {
@@ -21,9 +20,7 @@ module.exports = {
 		filename: '[name].[contenthash].js',
 	},
 	devServer: {
-		static: {
-			directory: path.resolve( __dirname, 'demo' ),
-		},
+		static: false,
 		client: {
 			overlay: false,
 		},
@@ -38,7 +35,8 @@ module.exports = {
 				use: {
 					loader: 'babel-loader',
 					options: {
-						presets: [ '@wordpress/babel-preset-default' ],
+						presets: [ '@babel/preset-env' ],
+						targets: require( '@wordpress/browserslist-config' ),
 					},
 				},
 			},
@@ -57,7 +55,7 @@ module.exports = {
 		],
 	},
 	optimization: {
-		minimizer: [ new TerserPlugin(), new CssMinimizerPlugin() ],
+		minimizer: [ '...', new CssMinimizerPlugin() ],
 	},
 	plugins: [
 		new HtmlWebpackPlugin( {

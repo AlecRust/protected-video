@@ -19,7 +19,7 @@ class Protected_Video {
 	/**
 	 * Unique identifier of this plugin.
 	 *
-	 * @var string $plugin_name The string used to uniquely identify this plugin.
+	 * @var non-falsy-string $plugin_name The string used to uniquely identify this plugin.
 	 */
 	protected $plugin_name;
 
@@ -132,7 +132,7 @@ class Protected_Video {
 	/**
 	 * Utility returning plugin name uniquely identifying it.
 	 *
-	 * @return string The name of the plugin.
+	 * @return non-falsy-string The name of the plugin.
 	 */
 	public function get_plugin_name() {
 		return $this->plugin_name;

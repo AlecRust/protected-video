@@ -9,7 +9,7 @@ import Plyr from 'plyr';
 function shouldDisableRightClick() {
 	return Boolean(
 		window.ProtectedVideoSettings &&
-			window.ProtectedVideoSettings.disableRightClick
+		window.ProtectedVideoSettings.disableRightClick
 	);
 }
 

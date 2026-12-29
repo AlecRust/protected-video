@@ -2,8 +2,8 @@
  * Demo page CSS
  */
 
-@import "normalize.css";
-@import "../style";
+@use "normalize.css/normalize.css";
+@use "../style";
 
 :root {
 	--color-dark-grey: #455a64;

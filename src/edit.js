@@ -33,14 +33,14 @@ import './editor.scss';
  *
  * @see https://developer.wordpress.org/block-editor/reference-guides/block-api/block-edit-save/#edit
  *
- * @param {Object}   props               Component props.
- * @param {Object}   props.attributes    Block attributes.
- * @param {Function} props.setAttributes Updates block attributes.
+ * @param {Object}                       props               Component props.
+ * @param {Object}                       props.attributes    Block attributes.
+ * @param {(attributes: Object) => void} props.setAttributes Updates block attributes.
  * @return {Element} Element to render.
  */
 export default function Edit( props ) {
 	const { attributes, setAttributes } = props;
-	const { videoUrl } = attributes;
+	const { videoUrl = '' } = attributes;
 
 	const parsedVideo = videoUrl
 		? parseVideoUrl( videoUrl )
@@ -105,11 +105,11 @@ export default function Edit( props ) {
 									? __(
 											'Only YouTube and Vimeo URLs are supported.',
 											'protected-video'
-									  )
+										)
 									: __(
 											'Sorry, a video ID could not be found in that URL.',
 											'protected-video'
-									  ) }
+										) }
 							</Notice>
 						) }
 					</div>
