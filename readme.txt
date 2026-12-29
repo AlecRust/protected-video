@@ -3,7 +3,7 @@ Contributors:      alecrust
 Tags:              video, player, plyr, youtube, vimeo
 Requires at least: 6.6
 Tested up to:      7.2
-Stable tag:        2.0.4
+Stable tag:        2.0.5
 Requires PHP:      7.2
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -118,6 +118,14 @@ For performance reasons, Protected Video only loads its associated JS and CSS wh
 5. Optional Shortcode embed method also supported.
 
 == Changelog ==
+
+= 2.0.5 - 2026-12-29 =
+
+* Update WordPress "Tested up to" version to 7.2
+* Update npm and Composer dependencies and migrate build and lint tooling
+* Bump actions/setup-node from 6 to 7
+* Bump actions/checkout from 6 to 7
+* Bump actions/upload-pages-artifact from 4 to 5
 
 = 2.0.4 - 2026-04-18 =
 

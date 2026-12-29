@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+#### [2.0.5](https://github.com/AlecRust/protected-video/releases/tag/2.0.5)
+
+> 29 December 2026
+
+- Update WordPress "Tested up to" version to 7.2 [`a828c64`](https://github.com/AlecRust/protected-video/commit/a828c647029ee8a96e951cb534d329fd35d4be86)
+- Update npm and Composer dependencies and migrate build and lint tooling [`d4c1853`](https://github.com/AlecRust/protected-video/commit/d4c1853ea65f484dc43e350c04751756dbbbb70a)
+- Bump actions/setup-node from 6 to 7 [`fd81805`](https://github.com/AlecRust/protected-video/commit/fd818058b7316bc3f507a4ba6d649e0af9106390)
+- Bump actions/checkout from 6 to 7 [`569a056`](https://github.com/AlecRust/protected-video/commit/569a056bcc19ed81e4f5e498f8ab88b0a6990685)
+- Bump actions/upload-pages-artifact from 4 to 5 [`2c4e37f`](https://github.com/AlecRust/protected-video/commit/2c4e37ffa8d309f0e66af4368eabc68b22465eda)
+
 #### [2.0.4](https://github.com/AlecRust/protected-video/releases/tag/2.0.4)
 
 > 18 April 2026
